@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "io.github.sasirulk.totp",
+  "id": "eduardo.2fa",
   "name": "2FA",
   "version": "0.1.0",
-  "author": "Sasiru Ravihansa",
+  "author": "eduardo (fork of sasiruLK/omarchy-totp)",
   "license": "MIT",
   "description": "TOTP authenticator for omarchy-shell. Live two-factor codes in the bar, secrets in your keyring, enrolment by scanning the QR code straight off the screen. Fully offline.",
   "kinds": [

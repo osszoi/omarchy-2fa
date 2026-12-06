@@ -19,8 +19,8 @@ import "Store.js" as Store
 // beacon. There is no exception to this rule anywhere in this plugin.
 Panel {
   id: root
-  moduleName: "io.github.sasirulk.totp"
-  ipcTarget: "io.github.sasirulk.totp"
+  moduleName: "eduardo.2fa"
+  ipcTarget: "eduardo.2fa"
 
   // "list" | "add" | "manual" | "export" | "restore" | "image"
   property string view: "list"

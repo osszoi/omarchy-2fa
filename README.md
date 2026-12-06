@@ -1,5 +1,9 @@
 # 2FA
 
+Fork of [sasiruLK/omarchy-totp](https://github.com/sasiruLK/omarchy-totp) (MIT), renamed to
+`eduardo.2fa`. Accounts still live under the `omarchy-totp` keyring service and
+`~/.local/share/omarchy-totp`, so an existing upstream install carries over.
+
 Two-factor codes in the Omarchy bar. Click one to copy it, or right-click to
 type it straight into the window underneath.
 
@@ -13,14 +17,14 @@ network connections at all.
 ## Install
 
 ```
-omarchy plugin add https://github.com/sasiruLK/omarchy-totp.git --enable
+omarchy plugin add https://github.com/osszoi/omarchy-2fa.git --enable
 ```
 
 That places the icon in the right-hand section of the bar. To put it somewhere
 else:
 
 ```
-omarchy bar move io.github.sasirulk.totp --section center
+omarchy bar move eduardo.2fa --section center
 ```
 
 ## Adding an account
@@ -70,7 +74,7 @@ don't start typing a code that is about to roll over.
 You can also bind a key to open it, in `~/.config/hypr/bindings.conf`:
 
 ```
-bindd = SUPER, semicolon, 2FA codes, exec, omarchy-shell shell toggle io.github.sasirulk.totp
+bindd = SUPER, semicolon, 2FA codes, exec, omarchy-shell shell toggle eduardo.2fa
 ```
 
 ## Export and restore
@@ -131,7 +135,7 @@ not run any code from the plugin, so it cannot clean up the keyring entries or
 the account list on its own — those two commands do:
 
 ```
-omarchy plugin remove io.github.sasirulk.totp
+omarchy plugin remove eduardo.2fa
 secret-tool clear service omarchy-totp
 rm -rf ~/.local/share/omarchy-totp
 ```
@@ -139,8 +143,8 @@ rm -rf ~/.local/share/omarchy-totp
 The bar layout entry is left behind too; remove it with:
 
 ```
-omarchy bar move io.github.sasirulk.totp --section right
-omarchy plugin disable io.github.sasirulk.totp
+omarchy bar move eduardo.2fa --section right
+omarchy plugin disable eduardo.2fa
 ```
 
 If you would rather do it before uninstalling, **Remove all accounts and data**
